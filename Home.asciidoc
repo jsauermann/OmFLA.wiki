@@ -13,7 +13,7 @@ The device consists of 4 main components:
 
 image::https://github.com/jsauermann/OmFLA/blob/master/pictures/components.jpg[Some OmFLA components]
 
-The RFID reader and the battery are standard components that can be purchased elsewhere. The casing was printed with a 3D printer, and the source file for doing so are provided by the OmFLA project. Finally, the micro-controller can either use a factory-made PCB (as shown above), or otherwise soldered on a breadboard. The schematics for the PCB is relatively simple, so that a breadboard is a feasible alternative to a factury made PCB. A little working experience with soldering is requireded in both cases, though.
+The RFID reader and the battery are standard components that can be purchased elsewhere. The casing was printed with a 3D printer, and the source file for doing so is provided by the OmFLA project. Finally, the micro-controller can either use a factory-made PCB (as shown above), or otherwise soldered on a breadboard. The schematics for the PCB is relatively simple, so that a breadboard is a feasible alternative to a factury made PCB. A little working experience with soldering is requireded in both cases, though.
 
 The casing has a round cut-out with the size of a FreestyleLibre sensor which holds the device in place. After switching-the device on, the device is put over the sensor (usually worn on the upper arm) and fixed by e.g. a cotton tube). The device has a weight of about 130g.
 
@@ -45,3 +45,8 @@ With thew current settings of:
    RELATIVE_LOW    =  50,   // beep if glucose < initial - RELATIVE_LOW
 
 the author normally tries to reach a glucose level around 150 mg/dl (~8.3 mmol/l) before going to sleep and was so far able to avoid any night-time hypoglycemia. In about 70% of the nights in which the device was used, the device alarmed the author of a coming hypoglycemia.
+
+## Acknowledgements
+We would like say "Thank You" to the http://www.openscad.org/[openscad project] for their absolutely cool *openscad* program, which was used to design the OmFLA casing in virtually no time.
+
+We would also like to thank https://www.beta-layout.com[Beta Layout GmbH] for manufacturing prototypes of the green PCB promptly and with the as usual high quality.
