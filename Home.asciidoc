@@ -20,4 +20,26 @@ No other equipment (like a smart watch or a smart-phone) is needed to operate th
 ## Theory of Operation
 Unfortunately the manufacturer Abbott if the FreestyleLibre Sensors has not published any detailed Specification of the snesors. That makes it difficult to interpret the sensor data precisely and leads to a lower than necessary precision of the measured glucose values. In particular the details about the calibration of the device is unknown.
 
-To partly compensate this lack of information, the OmFLA device uses both absolute and relative thresholds. The thresholds themselves 
+To partly compensate this lack of information, the OmFLA device uses both absolute and relative thresholds. The thresholds themselves can be changed in the software and after changing the thresholds, the device needs to be re-flashed. The top-level algorithm of the device is roughly the following:
+
+----
+At power-on: read glucose-level from the sensor and store it as "initial_glucose".
+Repeat forever:
+    wait 2 minutes
+    read glucose-level from the sensor
+----if (glucose-level > ABSOLUTE_HIGH                      // subject to calibration errors
+     or glucose-level < ABSOLUTE_LOW                       // subject to calibration errors
+     or glucose-level > initial_glucose + RELATIVE_HIGH    // less subject to calibration errors
+     or glucose-level < initial_glucose - RELATIVE_LOW)    // less subject to calibration errors
+       beep();
+----
+With thew current settings of:
+
+   ABSOLUTE_HIGH   = 200,   // beep if glucose > ABSOLUTE_HIGH
+   ABSOLUTE_LOW    =  80,   // beep if glucose < ABSOLUTE_LOW
+   RELATIVE_HIGH   =  50,   // beep if glucose > initial + RELATIVE_HIGH
+   RELATIVE_LOW    =  50,   // beep if glucose < initial - RELATIVE_LOW
+
+----
+the author tries to reach a glocose level around 150 mg/dl before going to sleep and was so far able to avoid
+any night-time hypo-glycemias. 
