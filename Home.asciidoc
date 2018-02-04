@@ -6,12 +6,12 @@ The main purpose of OmFLA is to continuously monitor glucose levels of a user at
 
 The device consists of 4 main components:
 
-. an RFID reader PCB.
-. a micro-controller PCB,
+. an RFID reader PCB (red),
+. a micro-controller PCB (green),
 . an Lithion-Ion battery, and
 . a casing
 
-image::https://github.com/jsauermann/OmFLA.wiki.git/trunk/components.jpg[OmFLA components]
+image::https://github.com/jsauermann/OmFLA/blob/master/pictures/components.jpg[OmFLA components]
 
 The RFID reader and the battery are standard components that can be purchased elsewhere. The casing can be produced with a 3D printer, and the source file for doing so are provided by the OmFLA project. Finally, the micro-controller can either use a factory-made PCB, or a breadboard. The schematics for the PCM is relatively simple.
 
