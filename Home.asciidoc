@@ -13,7 +13,7 @@ The device consists of 4 main components:
 
 image::https://github.com/jsauermann/OmFLA/blob/master/pictures/components.jpg[Some OmFLA components]
 
-The RFID reader and the battery are standard components that can be purchased elsewhere. The casing was prointed with a 3D printer, and the source file for doing so are provided by the OmFLA project. Finally, the micro-controller can either use a factory-made PCB (as shown above), or otherwise soldered on a breadboard. The schematics for the PCB is relatively simple, so that a breadboard is a feasible alternative to a factury made PCB. A little working experience with soldering is requireded in both cases, though.
+The RFID reader and the battery are standard components that can be purchased elsewhere. The casing was printed with a 3D printer, and the source file for doing so are provided by the OmFLA project. Finally, the micro-controller can either use a factory-made PCB (as shown above), or otherwise soldered on a breadboard. The schematics for the PCB is relatively simple, so that a breadboard is a feasible alternative to a factury made PCB. A little working experience with soldering is requireded in both cases, though.
 
 The casing has a round cut-out with the size of a FreestyleLibre sensor which holds the device in place. After switching-the device on, the device is put over the sensor (usually worn on the upper arm) and fixed by e.g. a cotton tube). The device has a weight of about 130g.
 
