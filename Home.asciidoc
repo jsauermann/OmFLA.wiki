@@ -1,0 +1,23 @@
+# OmFLA - One more FreestyleLibre Alarm
+
+*OmFLA* is a small (77mm x 58mm x 27 mm) hardware device that beeps if the glucose levels that are reported by a FreestyleLibre glucose sensor exceed certain thresholds.
+
+The main purpose of OmFLA is to continuously monitor glucose levels of a user at night time, and to wake up the user before an hypo- or hyperglycemia occurs.
+
+The device consists of 4 main components:
+
+. an RFID reader PCB.
+. a micro-controller PCB,
+. an Lithion-Ion battery, and
+. a casing
+
+The RFID reader and the battery are standard components that can be purchased elsewhere. The casing can be produced with a 3D printer, and the source file for doing so are provided by the OmFLA project. Finally, the micro-controller can either use a factory-made PCB, or a breadboard. The schematics for the PCM is relatively simple.
+
+The casing has a round cut-out with the size of a FreestyleLibre sensor which holds the device in place. After switching-the device on, the device is put over the sensor (usually worn on the upper arm) and fixed by e.g. a cotton tube). The device has a weight of about 130g.
+
+No other equipment (like a smart watch or a smart-phone) is needed to operate the device.
+
+## Theory of Operation
+Unfortunately the manufacturer Abbott if the FreestyleLibre Sensors has not published any detailed Specification of the snesors. That makes it difficult to interpret the sensor data precisely and leads to a lower than necessary precision of the measured glucose values. In particular the details about the calibration of the device is unknown.
+
+To partly compensate this lack of information, the OmFLA device uses both absolute and relative thresholds. The thresholds themselves 
