@@ -11,6 +11,8 @@ The device consists of 4 main components:
 . an Lithion-Ion battery, and
 . a casing
 
+image::trunk/components.jpg[OmFLA components]
+
 The RFID reader and the battery are standard components that can be purchased elsewhere. The casing can be produced with a 3D printer, and the source file for doing so are provided by the OmFLA project. Finally, the micro-controller can either use a factory-made PCB, or a breadboard. The schematics for the PCM is relatively simple.
 
 The casing has a round cut-out with the size of a FreestyleLibre sensor which holds the device in place. After switching-the device on, the device is put over the sensor (usually worn on the upper arm) and fixed by e.g. a cotton tube). The device has a weight of about 130g.
